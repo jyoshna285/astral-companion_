@@ -1,0 +1,8 @@
+react
+react-dom
+typescript
+vite
+tailwindcss
+postcss
+autoprefixer
+eslint
